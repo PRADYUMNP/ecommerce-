@@ -2,7 +2,7 @@ export const NAV_LINKS = [
   { label: "SHOP", href: "/shop" },
   { label: "NEW", href: "/#new-launch" },
   { label: "BEST SELLERS", href: "/#best-sellers" },
-  { label: "OUR STORY", href: "/#our-story" },
+  { label: "OUR STORY", href: "/pure-balance" },
 ];
 
 export const NEW_LAUNCH_ITEMS = [
