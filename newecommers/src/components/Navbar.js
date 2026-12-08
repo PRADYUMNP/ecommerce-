@@ -12,25 +12,19 @@ export function SwissLogo({ className = "" }) {
       aria-label="SWISS image Home"
       className={`block select-none ${className}`}
     >
-      <div className="flex flex-col leading-none">
-        <span className="text-[#4E5761] font-bold tracking-[0.01em] text-[min(3.33vw,64px)] leading-[0.86]">
-          SWISS
-        </span>
-        <div className="flex items-center gap-[min(0.55vw,10px)] mt-[min(0.36vw,7px)]">
-          <span className="inline-flex items-center justify-center w-[min(2.14vw,41px)] h-[min(2.14vw,41px)] bg-[#D91E24] shrink-0">
-            <svg
-              viewBox="0 0 24 24"
-              className="w-[56%] h-[56%] fill-white"
-              aria-hidden="true"
-            >
-              <rect x="9.8" y="3.5" width="4.4" height="17" />
-              <rect x="3.5" y="9.8" width="17" height="4.4" />
-            </svg>
-          </span>
-          <span className="text-[#4E5761] font-light tracking-[-0.025em] text-[min(3.44vw,66px)] leading-[0.78] -mt-[min(0.3vw,6px)]">
-            image
-          </span>
-        </div>
+      <div className="relative overflow-hidden w-[110px] sm:w-[145px] md:w-[min(12.2vw,234px)] aspect-[6632/3240]">
+        <img
+          src="/logo_swiss%20image.png"
+          alt="SWISS image"
+          draggable={false}
+          className="absolute max-w-none pointer-events-none select-none"
+          style={{
+            width: "160.84%",
+            height: "auto",
+            left: "-29.80%",
+            top: "-81.85%",
+          }}
+        />
       </div>
     </Link>
   );
