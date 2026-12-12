@@ -42,3 +42,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# raw design & client reference assets (not used at runtime)
+/images update/
+/swiss image website - banners 1/
+/Web 1920 – 1/
+*.mov.bak
+*.log

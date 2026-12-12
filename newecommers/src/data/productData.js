@@ -6,12 +6,12 @@ export const PRODUCT_DETAIL = {
   price: 50,
   description:
     "We bring Swiss skin care expertise closer and make it accessible for women. Inspired by pure Swiss Alpine Glacier Water, we marry nature with science to provide innovative products that add a magic touch to your skin, bringing women's beauty to the surface.",
-  image: "/images/product/hero-bottle.png",
+  image: "/images/product/hero-bottle.webp",
   galleryImages: {
-    hero: "/images/product/hero-bottle.png",
-    proven: "/images/product/proven-oil.png",
-    centella: "/images/product/centella-bottle.png",
-    skin: "/images/product/skin-apply.png",
+    hero: "/images/product/hero-bottle.webp",
+    proven: "/images/product/proven-oil.webp",
+    centella: "/images/product/centella-bottle.webp",
+    skin: "/images/product/skin-apply.webp",
   },
   faq: {
     question: "What is Super Restorative Day Cream - All Skin Types?",
@@ -37,7 +37,7 @@ export const PRODUCT_DETAIL = {
     {
       id: "centella",
       name: "Centella",
-      image: "/images/product/ing-centella.png",
+      image: "/images/product/ing-centella.webp",
       summary:
         "A soothing botanical extract that calms irritation, strengthens the skin barrier, and...",
       fullText:
@@ -46,7 +46,7 @@ export const PRODUCT_DETAIL = {
     {
       id: "apricot",
       name: "Apricot",
-      image: "/images/product/ing-apricot.png",
+      image: "/images/product/ing-apricot.webp",
       summary:
         "A lightweight, skin-loving oil rich in vitamins that gently dissolves makeup and impurities, leaving...",
       fullText:
@@ -61,7 +61,7 @@ export const RECENTLY_VIEWED_ITEMS = [
     range: "Pure Balance",
     title: "Hydrating Water\nGel Cream",
     price: 50,
-    image: "/images/product/rv-1.png",
+    image: "/images/product/rv-1.webp",
     imageClass: "w-[92%] h-[92%] object-contain",
   },
   {
@@ -69,7 +69,7 @@ export const RECENTLY_VIEWED_ITEMS = [
     range: "Pure Balance",
     title: "Hydrating Water\nGel Cream",
     price: 50,
-    image: "/images/product/rv-2.png",
+    image: "/images/product/rv-2.webp",
     imageClass: "w-[72%] h-[72%] object-contain",
   },
   {
@@ -77,7 +77,7 @@ export const RECENTLY_VIEWED_ITEMS = [
     range: "Pure Balance",
     title: "Hydrating Serum",
     price: 50,
-    image: "/images/product/rv-3.png",
+    image: "/images/product/rv-3.webp",
     imageClass: "w-[72%] h-[72%] object-contain",
   },
   {
@@ -85,7 +85,7 @@ export const RECENTLY_VIEWED_ITEMS = [
     range: "Pure Balance",
     title: "Hydrating Serum",
     price: 50,
-    image: "/images/product/rv-4.png",
+    image: "/images/product/rv-4.webp",
     imageClass: "w-[92%] h-[92%] object-contain",
   },
 ];

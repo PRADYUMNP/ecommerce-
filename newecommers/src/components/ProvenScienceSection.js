@@ -21,7 +21,7 @@ export default function ProvenScienceSection() {
       id="proven-science"
       className="w-full max-w-[1920px] mx-auto bg-[#EBEBEB] pb-[min(7.8vw,150px)]"
     >
-      <h2 className="text-center text-[#4E5761] font-semibold uppercase tracking-[0.015em] text-[24px] sm:text-[32px] md:text-[min(3.38vw,65px)] leading-[1.15] mb-[min(2.7vw,52px)] px-4">
+      <h2 className="text-center text-[#4E5761] font-semibold uppercase tracking-[0.015em] text-[26px] sm:text-[35px] leading-[1.15] mb-[min(2.7vw,52px)] px-4">
         PROVEN SCIENCE. TESTED RESULTS.
       </h2>
 
@@ -38,6 +38,8 @@ export default function ProvenScienceSection() {
                 <img
                   src={card.image}
                   alt={card.caption}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
                 />
               </button>

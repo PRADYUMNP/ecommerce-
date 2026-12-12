@@ -14,9 +14,11 @@ export function SwissLogo({ className = "" }) {
     >
       <div className="relative overflow-hidden w-[110px] sm:w-[145px] md:w-[min(12.2vw,234px)] aspect-[6632/3240]">
         <img
-          src="/logo_swiss%20image.png"
+          src="/logo_swiss_image.webp"
           alt="SWISS image"
           draggable={false}
+          fetchPriority="high"
+          decoding="sync"
           className="absolute max-w-none pointer-events-none select-none"
           style={{
             width: "160.84%",
@@ -48,7 +50,7 @@ export default function Navbar({ variant = "overlay" }) {
       <header
         className={
           isSolid
-            ? "relative w-full max-w-[1920px] mx-auto h-[72px] sm:h-[96px] md:h-[min(10.26vw,197px)] bg-white z-30"
+            ? "relative w-full h-[72px] sm:h-[96px] md:h-[min(10.26vw,197px)] bg-white z-30"
             : "absolute top-0 left-0 right-0 z-30 pointer-events-none"
         }
       >

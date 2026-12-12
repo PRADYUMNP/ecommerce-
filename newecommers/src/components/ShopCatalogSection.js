@@ -68,6 +68,8 @@ export default function ShopCatalogSection() {
                     <img
                       src={product.image}
                       alt={`${product.range} ${product.title.replace("\n", " ")}`}
+                      loading="lazy"
+                      decoding="async"
                       className={`${product.imageClass} transition-transform duration-300 group-hover:scale-105`}
                     />
                   </div>
@@ -113,8 +115,10 @@ export default function ShopCatalogSection() {
       {/* Full-Width Mountain Banner Above Footer */}
       <div className="w-full overflow-hidden">
         <img
-          src="/images/shop/mountain-banner.png"
+          src="/images/shop/mountain-banner.webp"
           alt="SWISS image Alpine Peak"
+          loading="lazy"
+          decoding="async"
           className="w-full h-auto block select-none"
         />
       </div>

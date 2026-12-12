@@ -13,8 +13,10 @@ export default function PureBalanceStorySection() {
         </div>
 
         <img
-          src="/images/pure-balance/models-banner.png"
+          src="/images/pure-balance/models-banner.webp"
           alt="Four women holding Pure Balance cleansers"
+          loading="lazy"
+          decoding="async"
           className="w-full h-auto block select-none"
         />
       </div>

@@ -32,6 +32,8 @@ export default function ProductDetailSection() {
             <img
               src={PRODUCT_DETAIL.galleryImages.hero}
               alt={`${PRODUCT_DETAIL.range} ${PRODUCT_DETAIL.name} ${PRODUCT_DETAIL.subtitle}`}
+              fetchPriority="high"
+              decoding="sync"
               className="w-[92%] h-[92%] object-contain select-none"
             />
           </div>
@@ -41,6 +43,8 @@ export default function ProductDetailSection() {
             <img
               src={PRODUCT_DETAIL.galleryImages.proven}
               alt="100% Proven Results - Tested on 100 People"
+              loading="lazy"
+              decoding="async"
               className="w-full h-full object-cover select-none"
             />
             <div className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center pointer-events-none">
@@ -60,6 +64,8 @@ export default function ProductDetailSection() {
             <img
               src={PRODUCT_DETAIL.galleryImages.centella}
               alt="Pure Balance Cleansing Oil in Centella leaves"
+              loading="lazy"
+              decoding="async"
               className="w-full h-full object-cover select-none"
             />
           </div>
@@ -69,6 +75,8 @@ export default function ProductDetailSection() {
             <img
               src={PRODUCT_DETAIL.galleryImages.skin}
               alt="Deeply purifies pores without stripping skin's moisture"
+              loading="lazy"
+              decoding="async"
               className="w-full h-full object-cover select-none"
             />
             <div className="absolute left-[min(8.5vw,163px)] bottom-[min(6.4vw,123px)] right-6 pointer-events-none">
@@ -186,6 +194,8 @@ export default function ProductDetailSection() {
                   <img
                     src={ing.image}
                     alt={ing.name}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover"
                   />
                 </div>

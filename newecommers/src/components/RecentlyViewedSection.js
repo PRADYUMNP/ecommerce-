@@ -19,7 +19,7 @@ export default function RecentlyViewedSection() {
 
   return (
     <section className="w-full max-w-[1920px] mx-auto bg-white pt-[min(6vw,115px)] pb-[min(5.2vw,100px)]">
-      <h2 className="px-4 md:pl-[min(2.86vw,55px)] text-[#4E5761] font-normal text-[28px] md:text-[min(2.9vw,56px)] leading-tight mb-[min(2.3vw,44px)]">
+      <h2 className="px-4 md:pl-[min(2.86vw,55px)] text-[#4E5761] font-normal text-[28px] sm:text-[35px] leading-tight mb-[min(2.3vw,44px)]">
         Recently Viewed
       </h2>
 
@@ -41,6 +41,8 @@ export default function RecentlyViewedSection() {
                     <img
                       src={product.image}
                       alt={`${product.range} ${product.title.replace("\n", " ")}`}
+                      loading="lazy"
+                      decoding="async"
                       className={`${product.imageClass} transition-transform duration-300 group-hover:scale-105`}
                     />
                   </div>

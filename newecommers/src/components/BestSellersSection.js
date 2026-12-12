@@ -19,9 +19,9 @@ export default function BestSellersSection() {
   return (
     <section
       id="best-sellers"
-      className="w-full max-w-[1920px] mx-auto bg-[#EBEBEB] pb-[min(7.2vw,138px)]"
+      className="w-full max-w-[1920px] mx-auto bg-[#EBEBEB] pb-[min(4.5vw,86px)]"
     >
-      <h2 className="text-center text-[#4E5761] font-normal text-[34px] md:text-[min(4.5vw,86px)] leading-[1.15] mb-[min(3.1vw,60px)]">
+      <h2 className="text-center text-[#4E5761] font-normal text-[28px] sm:text-[35px] leading-[1.15] mb-[min(3.1vw,60px)]">
         Best-Sellers
       </h2>
 
@@ -41,6 +41,8 @@ export default function BestSellersSection() {
                     <img
                       src={product.image}
                       alt={`${product.range} ${product.title.replace("\n", " ")}`}
+                      loading="lazy"
+                      decoding="async"
                       className={`${product.imageClass} transition-all duration-300 ${
                         product.hoverImage
                           ? "group-hover:opacity-0"
@@ -53,6 +55,8 @@ export default function BestSellersSection() {
                     <img
                       src={product.hoverImage}
                       alt={`${product.range} ${product.title.replace("\n", " ")} texture`}
+                      loading="lazy"
+                      decoding="async"
                       className="absolute inset-0 w-full h-full object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100"
                     />
                   )}

@@ -22,7 +22,7 @@ export default function NewLaunchSection() {
 
       {/* New Launch */}
       <div id="new-launch" className="pb-[min(5.8vw,112px)]">
-        <h2 className="text-center text-[#4E5761] font-normal text-[34px] md:text-[min(4.2vw,80px)] leading-[1.15] mb-[min(3.5vw,68px)]">
+        <h2 className="text-center text-[#4E5761] font-normal text-[28px] sm:text-[35px] leading-[1.15] mb-[min(3.5vw,68px)]">
           New Launch
         </h2>
 
@@ -38,6 +38,8 @@ export default function NewLaunchSection() {
                 <img
                   src={item.lifestyleImg}
                   alt={`${item.range} ${item.name}`}
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-full object-cover transition-opacity duration-300 ease-in-out group-hover:opacity-0"
                 />
 
@@ -46,6 +48,8 @@ export default function NewLaunchSection() {
                   <img
                     src={item.bottleImg}
                     alt={`${item.range} ${item.name} bottle`}
+                    loading="lazy"
+                    decoding="async"
                     className="h-[92%] w-auto object-contain"
                   />
                 </div>

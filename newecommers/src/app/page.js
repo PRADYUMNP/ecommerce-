@@ -11,8 +11,8 @@ export default function HomePage() {
     <main className="min-h-screen w-full bg-[#EBEBEB]">
       <HeroSection />
       <NewLaunchSection />
-      <ShopByConcernSection />
       <BestSellersSection />
+      <ShopByConcernSection />
       <ShopByRangeSection />
       <ProvenScienceSection />
       <Footer />

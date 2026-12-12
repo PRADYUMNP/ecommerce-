@@ -3,11 +3,15 @@
 import { useState } from "react";
 import Link from "next/link";
 import { PURE_BALANCE_PRODUCTS } from "@/data/pureBalanceData";
+import { SCIENCE_CARDS } from "@/data/homeData";
 import { useCart } from "@/context/CartContext";
+
+const PURE_BALANCE_REELS = SCIENCE_CARDS.slice(0, 3);
 
 export default function PureBalanceStepsAndProducts() {
   const { addToCart } = useCart();
   const [addedId, setAddedId] = useState(null);
+  const [activeReel, setActiveReel] = useState(null);
 
   const handleQuickAdd = (product) => {
     addToCart(product);
@@ -18,24 +22,17 @@ export default function PureBalanceStepsAndProducts() {
   };
 
   return (
-    <section className="w-full max-w-[1920px] mx-auto bg-[#E5C7AF] pt-[min(8.07vw,155px)] pb-[min(34vw,655px)]">
-      {/* Step 1 & Step 2 Cards */}
+    <section className="w-full max-w-[1920px] mx-auto bg-[#E5C7AF] pt-[min(8.07vw,155px)]">
+      {/* Two-Step Skincare Cleansing Routine */}
       <div className="px-4 md:pl-[min(4.11vw,79px)] md:pr-[min(3.125vw,60px)]">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-[min(1.77vw,34px)]">
-          <div className="w-full overflow-hidden">
-            <img
-              src="/images/pure-balance/step-1.png"
-              alt="Step 1 Cleansing Oil - Dissolve & Remove"
-              className="w-full h-auto block select-none"
-            />
-          </div>
-          <div className="w-full overflow-hidden">
-            <img
-              src="/images/pure-balance/step-2.png"
-              alt="Step 2 Facial Wash - Cleanse & Treat"
-              className="w-full h-auto block select-none"
-            />
-          </div>
+        <div className="w-full overflow-hidden">
+          <img
+            src="/images/pure-balance/two-step-routine.webp"
+            alt="Two-Step Skincare Cleansing Routine: Step 1 Cleansing Oil and Step 2 Facial Wash"
+            loading="lazy"
+            decoding="async"
+            className="w-full h-auto block select-none"
+          />
         </div>
       </div>
 
@@ -59,6 +56,8 @@ export default function PureBalanceStepsAndProducts() {
                     <img
                       src={product.image}
                       alt={`${product.range} ${product.title.replace("\n", " ")}`}
+                      loading="lazy"
+                      decoding="async"
                       className={`${product.imageClass} transition-transform duration-300 group-hover:scale-105`}
                     />
                   </div>
@@ -98,6 +97,64 @@ export default function PureBalanceStepsAndProducts() {
           })}
         </div>
       </div>
+
+      {/* Bottom Banner: Real People. Real Results + 3 Reels */}
+      <div className="mt-[min(8vw,154px)] relative w-full">
+        <div className="relative w-full aspect-[16210/7954] overflow-hidden">
+          <img
+            src="/images/pure-balance/bottom-banner.webp"
+            alt="Real People. Real Results — Pure Balance Collection"
+            loading="lazy"
+            decoding="async"
+            className="w-full h-full object-cover block select-none"
+          />
+        </div>
+
+        <div className="px-4 py-6 md:p-0 md:absolute md:left-[5.5%] md:top-[28%] md:w-[59.5%] md:h-[63%] grid grid-cols-3 gap-3 md:gap-[min(1.5vw,28px)] z-10">
+          {PURE_BALANCE_REELS.map((reel) => (
+            <button
+              key={reel.id}
+              type="button"
+              onClick={() => setActiveReel(reel)}
+              className="group relative w-full aspect-[701/1244] md:aspect-auto md:h-full overflow-hidden rounded-[min(0.625vw,12px)] shadow-[0_6px_20px_rgba(0,0,0,0.12)] text-left focus:outline-none"
+            >
+              <img
+                src={reel.image}
+                alt={reel.caption}
+                loading="lazy"
+                decoding="async"
+                className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+              />
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {activeReel && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4"
+          onClick={() => setActiveReel(null)}
+        >
+          <div
+            className="relative bg-white rounded-2xl max-w-sm w-full overflow-hidden shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              onClick={() => setActiveReel(null)}
+              aria-label="Close reel preview"
+              className="absolute top-3 right-3 z-10 w-8 h-8 rounded-full bg-black/60 text-white flex items-center justify-center text-lg hover:bg-black"
+            >
+              &times;
+            </button>
+            <img
+              src={activeReel.image}
+              alt={activeReel.caption}
+              className="w-full h-auto object-cover"
+            />
+          </div>
+        </div>
+      )}
     </section>
   );
 }

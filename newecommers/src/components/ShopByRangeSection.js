@@ -7,7 +7,7 @@ export default function ShopByRangeSection() {
       id="shop-by-range"
       className="w-full max-w-[1920px] mx-auto bg-[#EBEBEB] pb-[min(6.7vw,128px)]"
     >
-      <h2 className="text-center text-[#4E5761] font-normal text-[36px] md:text-[min(4.7vw,90px)] leading-[1.15] mb-[min(2.7vw,52px)]">
+      <h2 className="text-center text-[#4E5761] font-normal text-[28px] sm:text-[35px] leading-[1.15] mb-[min(2.7vw,52px)]">
         Shop By Range
       </h2>
 
@@ -22,6 +22,8 @@ export default function ShopByRangeSection() {
               <img
                 src={item.image}
                 alt={item.title}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"
               />
 
